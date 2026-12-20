@@ -1,59 +1,23 @@
-# Matheus Ferreira
+<p align="center">
+  <img src="assets/banner.png" alt="Matheus Ferreira | Engenheiro de Software e IA" width="100%" />
+</p>
 
-🚀 Automation | Data | SaaS Builder
+Sou analista de desenvolvimento na Autodoc. Meu trabalho é colocar IA aplicada em produção, juntando arquitetura de dados, servidores MCP e fluxos de agentes autônomos guiados por especificação (SDD).
 
-Sou analista de automação e dados focado em criar sistemas que eliminam trabalho manual e transformam dados em decisões.
+### Em que estou focado
 
-Atuo desenvolvendo automações, integrações entre APIs e produtos SaaS, além de soluções de análise e visualização de dados para operações.
+- Servidores **MCP (Model Context Protocol)** conectando agentes de IA a sistemas corporativos e dados reais
+- Orquestração prática de **agentes autônomos** com **Spec-Driven Development (SDD)** e revisão adversarial
+- Engenharia de software, APIs e **plataformas de dados** com foco em confiabilidade em produção
+- Construção de produtos e automações próprias no tempo livre
 
----
+### Stack principal
 
-## 🚧 Projetos
+- **Linguagens e dados:** Python, SQL, PostgreSQL
+- **IA e agentes:** MCP, agentes autônomos, Spec-Driven Development, revisão de código com IA
+- **Plataforma:** APIs REST, pipelines de dados, Databricks, Git
 
-### Navi
+### Onde me encontrar
 
-SaaS de automação e atendimento via WhatsApp para pequenos negócios.
-
-Objetivos do produto:
-
-• automatizar atendimento  
-• organizar pedidos e agendamentos  
-• transformar conversas em vendas  
-
-Tecnologias utilizadas:
-
-Python • PostgreSQL • APIs • Webhooks • Cloud
-
----
-
-## 🛠 Tech Stack
-
-**Backend & Automação**
-
-- Python
-- REST APIs
-- Webhooks
-- Automação de processos
-
-**Dados**
-
-- SQL
-- Data pipelines
-- ETL
-- Modelagem de dados
-
-**Data Platforms**
-
-- Databricks
-
-**Data Visualization**
-
-- Dashboards operacionais
-- Indicadores de performance
-- Monitoramento de operações
-
-**Banco de dados**
-
-- PostgreSQL
-
-⭐ Se algum projeto aqui te ajudou, considere deixar uma estrela.
+- [LinkedIn](https://www.linkedin.com/in/matheus-fqs/)
+- [X (@mathfq_)](https://x.com/mathfq_)
