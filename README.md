@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Matheus Ferreira | Engenheiro de Software e IA" width="100%" />
-</p>
+# Matheus Ferreira
+
+**Engenheiro de Software & IA** · MCP, Agentes Autônomos, SDD e Plataforma de Dados
 
 Sou analista de desenvolvimento na Autodoc. Meu trabalho é colocar IA aplicada em produção, juntando arquitetura de dados, servidores MCP e fluxos de agentes autônomos guiados por especificação (SDD).
 
